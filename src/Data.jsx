@@ -36,26 +36,26 @@ const dummyData = [
     time: "1:10 PM",
     image: "https://cdn-icons-png.flaticon.com/512/219/219980.png",
   },
-  {
-    id: 6,
-    name: "Robert Wilson",
-    role: "Analyst Lorem ipsum dolor sit amet",
-    time: "12:30 PM",
-    image: "https://cdn-icons-png.flaticon.com/512/219/219984.png",
-  },
-  {
-    id: 7,
-    name: "Sophia Taylor",
-    role: "Developer Lorem ipsum dolor sit amet",
-    time: "11:50 AM",
-    image: "https://cdn-icons-png.flaticon.com/512/219/219968.png",
-  },
-  {
-    id: 8,
-    name: "David Lee",
-    role: "Intern Lorem ipsum dolor sit amet",
-    time: "10:25 AM",
-    image: "https://cdn-icons-png.flaticon.com/512/219/219982.png",
-  },
+  // {
+  //   id: 6,
+  //   name: "Robert Wilson",
+  //   role: "Analyst Lorem ipsum dolor sit amet",
+  //   time: "12:30 PM",
+  //   image: "https://cdn-icons-png.flaticon.com/512/219/219984.png",
+  // },
+  // {
+  //   id: 7,
+  //   name: "Sophia Taylor",
+  //   role: "Developer Lorem ipsum dolor sit amet",
+  //   time: "11:50 AM",
+  //   image: "https://cdn-icons-png.flaticon.com/512/219/219968.png",
+  // },
+  // {
+  //   id: 8,
+  //   name: "David Lee",
+  //   role: "Intern Lorem ipsum dolor sit amet",
+  //   time: "10:25 AM",
+  //   image: "https://cdn-icons-png.flaticon.com/512/219/219982.png",
+  // },
 ];
 export default dummyData;
